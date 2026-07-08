@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rent cars at airports and cities worldwide with WanderPath. SUVs, sedans, electric vehicles, and more.">
+  <meta name="author" content="Muhammad Shahsawar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://html-travel-booking.roboticela.com/pages/cars.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <title>Cars | WanderPath Travel Booking</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>
+      <a href="../index.html">
+        <img src="../assets/icon.svg" alt="WanderPath logo" width="48" height="48">
+        WanderPath
+      </a>
+    </h1>
+    <p><em>Drive your adventure</em></p>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="hotels.html">Hotels</a></li>
+        <li><a href="cars.html" aria-current="page">Cars</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="cars-heading">
+      <header>
+        <h2 id="cars-heading">Search Car Rentals</h2>
+        <p>Flexible pickup and drop-off at airports, train stations, and city centers.</p>
+      </header>
+
+      <form action="booking.html" method="get">
+        <fieldset>
+          <legend>Car rental search</legend>
+
+          <p>
+            <label for="pickup-location">Pick-up location</label>
+            <input type="text" id="pickup-location" name="pickup" list="rental-locations" placeholder="Airport or city" required>
+          </p>
+
+          <p>
+            <label for="dropoff-location">Drop-off location</label>
+            <input type="text" id="dropoff-location" name="dropoff" list="rental-locations" placeholder="Same as pick-up">
+          </p>
+
+          <datalist id="rental-locations">
+            <option value="JFK Airport, New York">
+            <option value="LAX Airport, Los Angeles">
+            <option value="Heathrow Airport, London">
+            <option value="Downtown San Francisco">
+            <option value="Dubai International Airport">
+            <option value="Sydney Airport">
+          </datalist>
+
+          <p>
+            <label for="pickup-date">Pick-up date &amp; time</label>
+            <input type="datetime-local" id="pickup-date" name="pickup-datetime" min="2026-07-08T08:00" required>
+          </p>
+
+          <p>
+            <label for="dropoff-date">Drop-off date &amp; time</label>
+            <input type="datetime-local" id="dropoff-date" name="dropoff-datetime" min="2026-07-09T08:00" required>
+          </p>
+
+          <p>
+            <label for="car-category">Vehicle category</label>
+            <select id="car-category" name="category">
+              <option value="economy">Economy</option>
+              <option value="compact">Compact</option>
+              <option value="midsize">Midsize</option>
+              <option value="suv">SUV</option>
+              <option value="luxury">Luxury</option>
+              <option value="van">Van / Minivan</option>
+              <option value="electric">Electric</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="driver-age">Driver age</label>
+            <input type="number" id="driver-age" name="age" min="18" max="99" value="25" required>
+          </p>
+
+          <p>
+            <label><input type="checkbox" name="automatic" value="yes" checked> Automatic transmission</label>
+            <label><input type="checkbox" name="gps" value="yes"> GPS navigation</label>
+            <label><input type="checkbox" name="child-seat" value="yes"> Child seat</label>
+          </p>
+
+          <p>
+            <button type="submit">Search cars</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="fleet-heading">
+      <h2 id="fleet-heading">Our Fleet</h2>
+
+      <article>
+        <header>
+          <h3>Economy — Toyota Yaris</h3>
+        </header>
+        <figure>
+          <img src="../assets/icon.svg" alt="Economy car icon representing compact vehicle" width="128" height="128">
+          <figcaption>Perfect for city driving and short trips</figcaption>
+        </figure>
+        <dl>
+          <dt>Seats</dt>
+          <dd>4</dd>
+          <dt>Bags</dt>
+          <dd>2</dd>
+          <dt>Transmission</dt>
+          <dd>Automatic</dd>
+          <dt>Fuel</dt>
+          <dd>Petrol</dd>
+          <dt>Price</dt>
+          <dd><data value="35">$35/day</data></dd>
+        </dl>
+        <p><a href="booking.html?car=economy-yaris">Reserve</a></p>
+      </article>
+
+      <article>
+        <header>
+          <h3>SUV — Toyota RAV4</h3>
+        </header>
+        <dl>
+          <dt>Seats</dt>
+          <dd>5</dd>
+          <dt>Bags</dt>
+          <dd>4</dd>
+          <dt>Transmission</dt>
+          <dd>Automatic</dd>
+          <dt>Fuel</dt>
+          <dd>Hybrid</dd>
+          <dt>Price</dt>
+          <dd><data value="65">$65/day</data></dd>
+        </dl>
+        <p><a href="booking.html?car=suv-rav4">Reserve</a></p>
+      </article>
+
+      <article>
+        <header>
+          <h3>Electric — Tesla Model 3</h3>
+        </header>
+        <dl>
+          <dt>Seats</dt>
+          <dd>5</dd>
+          <dt>Range</dt>
+          <dd>350 miles</dd>
+          <dt>Transmission</dt>
+          <dd>Automatic</dd>
+          <dt>Charging</dt>
+          <dd>Included at partner stations</dd>
+          <dt>Price</dt>
+          <dd><data value="85">$85/day</data></dd>
+        </dl>
+        <p><a href="booking.html?car=electric-model3">Reserve</a></p>
+      </article>
+
+      <article>
+        <header>
+          <h3>Luxury — Mercedes E-Class</h3>
+        </header>
+        <dl>
+          <dt>Seats</dt>
+          <dd>5</dd>
+          <dt>Bags</dt>
+          <dd>3</dd>
+          <dt>Transmission</dt>
+          <dd>Automatic</dd>
+          <dt>Features</dt>
+          <dd>Leather interior, premium sound</dd>
+          <dt>Price</dt>
+          <dd><data value="120">$120/day</data></dd>
+        </dl>
+        <p><a href="booking.html?car=luxury-eclass">Reserve</a></p>
+      </article>
+    </section>
+
+    <section aria-labelledby="pricing-heading">
+      <h2 id="pricing-heading">Daily Rate Comparison</h2>
+
+      <table>
+        <caption>Car rental daily rates by category</caption>
+        <thead>
+          <tr>
+            <th scope="col">Category</th>
+            <th scope="col">Example Model</th>
+            <th scope="col">Seats</th>
+            <th scope="col">Daily Rate</th>
+            <th scope="col">Weekly Rate</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Economy</th>
+            <td>Toyota Yaris</td>
+            <td>4</td>
+            <td>$35</td>
+            <td>$210</td>
+          </tr>
+          <tr>
+            <th scope="row">Compact</th>
+            <td>Honda Civic</td>
+            <td>5</td>
+            <td>$42</td>
+            <td>$252</td>
+          </tr>
+          <tr>
+            <th scope="row">SUV</th>
+            <td>Toyota RAV4</td>
+            <td>5</td>
+            <td>$65</td>
+            <td>$390</td>
+          </tr>
+          <tr>
+            <th scope="row">Electric</th>
+            <td>Tesla Model 3</td>
+            <td>5</td>
+            <td>$85</td>
+            <td>$510</td>
+          </tr>
+          <tr>
+            <th scope="row">Luxury</th>
+            <td>Mercedes E-Class</td>
+            <td>5</td>
+            <td>$120</td>
+            <td>$720</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5"><small>Insurance and taxes calculated at checkout.</small></td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <aside aria-labelledby="rental-requirements">
+      <h2 id="rental-requirements">Rental Requirements</h2>
+      <ol>
+        <li>Valid driver's license held for at least 1 year</li>
+        <li>Minimum age 21 (25 for luxury and specialty vehicles)</li>
+        <li>Credit card in the driver's name for security deposit</li>
+        <li>International driving permit required in some countries</li>
+      </ol>
+
+      <details>
+        <summary>What insurance is included?</summary>
+        <p>Basic collision damage waiver is included. Supplemental liability and personal accident insurance are available at checkout.</p>
+      </details>
+    </aside>
+
+    <section aria-labelledby="car-cta">
+      <h2 id="car-cta">Book Your Rental</h2>
+      <p><a href="booking.html">Proceed to booking →</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="hotels.html">Hotels</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <address>
+      Email: <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a><br>
+      &copy; <time datetime="2026">2026</time> Muhammad Shahsawar
+    </address>
+  </footer>
+</body>
+</html>

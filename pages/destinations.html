@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore curated travel destinations with WanderPath. City guides, beaches, mountains, and cultural landmarks.">
+  <meta name="author" content="Muhammad Shahsawar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://html-travel-booking.roboticela.com/pages/destinations.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <title>Destinations | WanderPath Travel Booking</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>
+      <a href="../index.html">
+        <img src="../assets/icon.svg" alt="WanderPath logo" width="48" height="48">
+        WanderPath
+      </a>
+    </h1>
+    <p><em>Discover places that inspire wanderlust</em></p>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="hotels.html">Hotels</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="destinations.html" aria-current="page">Destinations</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="destinations-heading">
+      <header>
+        <h2 id="destinations-heading">Explore Destinations</h2>
+        <p>From ancient cities to pristine beaches — find your next adventure.</p>
+      </header>
+
+      <form action="booking.html" method="get">
+        <fieldset>
+          <legend>Filter destinations</legend>
+          <p>
+            <label for="region">Region</label>
+            <select id="region" name="region">
+              <option value="">All regions</option>
+              <option value="europe">Europe</option>
+              <option value="asia">Asia</option>
+              <option value="americas">Americas</option>
+              <option value="africa">Africa</option>
+              <option value="oceania">Oceania</option>
+              <option value="middle-east">Middle East</option>
+            </select>
+          </p>
+          <p>
+            <label for="interest">Interest</label>
+            <select id="interest" name="interest">
+              <option value="">Any interest</option>
+              <option value="beach">Beach</option>
+              <option value="culture">Culture &amp; History</option>
+              <option value="adventure">Adventure</option>
+              <option value="food">Food &amp; Wine</option>
+              <option value="nature">Nature &amp; Wildlife</option>
+              <option value="nightlife">Nightlife</option>
+            </select>
+          </p>
+          <p>
+            <label for="budget">Max budget per day (<abbr title="United States Dollar">USD</abbr>)</label>
+            <input type="number" id="budget" name="budget" min="50" max="1000" step="50" value="300">
+          </p>
+          <p>
+            <button type="submit">Find destinations</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="featured-destinations">
+      <h2 id="featured-destinations">Featured Destinations</h2>
+
+      <article>
+        <header>
+          <h3>Paris, France</h3>
+          <p><bdi>🇫🇷</bdi> Europe — City of Light</p>
+        </header>
+        <figure>
+          <picture>
+            <source media="(min-width: 800px)" srcset="../assets/preview.svg">
+            <img src="../assets/preview.svg" alt="Paris skyline with iconic landmarks" width="600" height="315">
+          </picture>
+          <figcaption>The Eiffel Tower, Louvre, and charming arrondissements await</figcaption>
+        </figure>
+        <p>Stroll along the Seine, savor croissants at sidewalk cafés, and explore world-renowned museums.</p>
+        <dl>
+          <dt>Best time to visit</dt>
+          <dd><time datetime="2026-04">April</time> – <time datetime="2026-06">June</time>, <time datetime="2026-09">September</time> – <time datetime="2026-10">October</time></dd>
+          <dt>Average daily cost</dt>
+          <dd><data value="250">$250</data></dd>
+          <dt>Popular activities</dt>
+          <dd>Museums, river cruises, patisserie tours</dd>
+        </dl>
+        <p><a href="booking.html?destination=paris">Plan trip to Paris</a></p>
+      </article>
+
+      <article>
+        <header>
+          <h3>Tokyo, Japan</h3>
+          <p><bdi>🇯🇵</bdi> Asia — Where tradition meets tomorrow</p>
+        </header>
+        <figure>
+          <img src="../assets/preview.svg" alt="Tokyo cityscape with neon lights and temples" width="600" height="315">
+          <figcaption>From serene temples to bustling Shibuya Crossing</figcaption>
+        </figure>
+        <p>Experience cutting-edge technology, exquisite cuisine, and centuries of cultural heritage.</p>
+        <dl>
+          <dt>Best time to visit</dt>
+          <dd><time datetime="2026-03">March</time> – <time datetime="2026-05">May</time> (cherry blossoms), <time datetime="2026-10">October</time> – <time datetime="2026-11">November</time></dd>
+          <dt>Average daily cost</dt>
+          <dd><data value="200">$200</data></dd>
+          <dt>Popular activities</dt>
+          <dd>Temple visits, sushi bars, anime districts</dd>
+        </dl>
+        <p><a href="booking.html?destination=tokyo">Plan trip to Tokyo</a></p>
+      </article>
+
+      <article>
+        <header>
+          <h3>Cape Town, South Africa</h3>
+          <p><bdi>🇿🇦</bdi> Africa — Mother City</p>
+        </header>
+        <p>Table Mountain, pristine beaches, and the Cape Winelands — an outdoor lover's paradise.</p>
+        <dl>
+          <dt>Best time to visit</dt>
+          <dd><time datetime="2026-11">November</time> – <time datetime="2027-03">March</time></dd>
+          <dt>Average daily cost</dt>
+          <dd><data value="150">$150</data></dd>
+        </dl>
+        <p><a href="booking.html?destination=cape-town">Plan trip to Cape Town</a></p>
+      </article>
+
+      <article>
+        <header>
+          <h3>Reykjavik, Iceland</h3>
+          <p><bdi>🇮🇸</bdi> Europe — Gateway to the Arctic</p>
+        </header>
+        <p>Northern lights, geothermal spas, and dramatic volcanic landscapes.</p>
+        <dl>
+          <dt>Best time to visit</dt>
+          <dd><time datetime="2026-06">June</time> – <time datetime="2026-08">August</time> (midnight sun), <time datetime="2026-09">September</time> – <time datetime="2027-03">March</time> (aurora)</dd>
+          <dt>Average daily cost</dt>
+          <dd><data value="300">$300</data></dd>
+        </dl>
+        <p><a href="booking.html?destination=reykjavik">Plan trip to Reykjavik</a></p>
+      </article>
+    </section>
+
+    <section aria-labelledby="regions-heading">
+      <h2 id="regions-heading">Destinations by Region</h2>
+
+      <table>
+        <caption>Top destinations organized by continent</caption>
+        <thead>
+          <tr>
+            <th scope="col">Region</th>
+            <th scope="col">Top City</th>
+            <th scope="col">Highlight</th>
+            <th scope="col">Avg. Flight</th>
+            <th scope="col">Trip Rating</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Europe</th>
+            <td>Barcelona</td>
+            <td>Gaudí architecture &amp; beaches</td>
+            <td>$450</td>
+            <td><meter value="4.8" min="0" max="5">4.8</meter></td>
+          </tr>
+          <tr>
+            <th scope="row">Asia</th>
+            <td>Bangkok</td>
+            <td>Street food &amp; temples</td>
+            <td>$680</td>
+            <td><meter value="4.6" min="0" max="5">4.6</meter></td>
+          </tr>
+          <tr>
+            <th scope="row">Americas</th>
+            <td>New York</td>
+            <td>Broadway &amp; skyline</td>
+            <td>$320</td>
+            <td><meter value="4.7" min="0" max="5">4.7</meter></td>
+          </tr>
+          <tr>
+            <th scope="row">Africa</th>
+            <td>Marrakech</td>
+            <td>Souks &amp; riads</td>
+            <td>$590</td>
+            <td><meter value="4.5" min="0" max="5">4.5</meter></td>
+          </tr>
+          <tr>
+            <th scope="row">Oceania</th>
+            <td>Sydney</td>
+            <td>Harbour &amp; opera house</td>
+            <td>$890</td>
+            <td><meter value="4.9" min="0" max="5">4.9</meter></td>
+          </tr>
+          <tr>
+            <th scope="row">Middle East</th>
+            <td>Dubai</td>
+            <td>Luxury &amp; desert safaris</td>
+            <td>$550</td>
+            <td><meter value="4.7" min="0" max="5">4.7</meter></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <aside aria-labelledby="travel-guide">
+      <h2 id="travel-guide">Packing Checklist</h2>
+      <ul>
+        <li>Passport and visa documents</li>
+        <li>Universal power adapter</li>
+        <li>Comfortable walking shoes</li>
+        <li>Reusable water bottle</li>
+        <li>Travel insurance confirmation</li>
+        <li>Local currency or travel card</li>
+      </ul>
+
+      <details>
+        <summary>Visa requirements by country</summary>
+        <p>Visa policies change frequently. Check your government's travel advisory website before departure. Many destinations offer visa-on-arrival or e-visa options.</p>
+      </details>
+    </aside>
+
+    <section aria-labelledby="seasonal-heading">
+      <h2 id="seasonal-heading">Seasonal Highlights</h2>
+      <ol>
+        <li>
+          <strong>Spring</strong> — Cherry blossoms in Japan, tulips in Netherlands
+          <ins datetime="2026-03-20">Updated for 2026 season</ins>
+        </li>
+        <li>
+          <strong>Summer</strong> — Mediterranean coast, Scandinavian midnight sun
+        </li>
+        <li>
+          <strong>Autumn</strong> — New England foliage, wine harvest in Tuscany
+        </li>
+        <li>
+          <strong>Winter</strong> — Alpine skiing, Northern Lights in Iceland
+          <del datetime="2025-12-01">Previous: Only December recommended</del>
+        </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="dest-cta">
+      <h2 id="dest-cta">Start Planning</h2>
+      <p>Combine flights, hotels, and cars for your dream destination.</p>
+      <p>
+        <a href="flights.html">Book flights</a> |
+        <a href="hotels.html">Find hotels</a> |
+        <a href="booking.html">Complete booking</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="hotels.html">Hotels</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <address>
+      Email: <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a><br>
+      &copy; <time datetime="2026">2026</time> Muhammad Shahsawar
+    </address>
+  </footer>
+</body>
+</html>

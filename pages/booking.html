@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Complete your travel booking with WanderPath. Flights, hotels, cars, and passenger details in one form.">
+  <meta name="author" content="Muhammad Shahsawar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://html-travel-booking.roboticela.com/pages/booking.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <title>Booking | WanderPath Travel Booking</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>
+      <a href="../index.html">
+        <img src="../assets/icon.svg" alt="WanderPath logo" width="48" height="48">
+        WanderPath
+      </a>
+    </h1>
+    <p><em>Complete your reservation</em></p>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="hotels.html">Hotels</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="booking.html" aria-current="page">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="booking-heading">
+      <header>
+        <h2 id="booking-heading">Travel Booking Form</h2>
+        <p>Fill in your details below to complete your reservation. All fields marked with <abbr title="required">*</abbr> are mandatory.</p>
+      </header>
+
+      <form action="https://httpbin.org/post" method="post">
+        <fieldset>
+          <legend>Step 1 — Select services</legend>
+
+          <p>
+            <label for="booking-type">Booking type</label>
+            <select id="booking-type" name="booking-type" required>
+              <option value="">Choose a service</option>
+              <option value="flight">Flight only</option>
+              <option value="hotel">Hotel only</option>
+              <option value="car">Car rental only</option>
+              <option value="package">Flight + Hotel package</option>
+              <option value="full">Flight + Hotel + Car</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="booking-destination">Destination</label>
+            <input type="text" id="booking-destination" name="destination" list="booking-destinations" placeholder="Where are you going?" required>
+            <datalist id="booking-destinations">
+              <option value="Paris, France">
+              <option value="Tokyo, Japan">
+              <option value="New York, USA">
+              <option value="Dubai, UAE">
+              <option value="Sydney, Australia">
+              <option value="Barcelona, Spain">
+              <option value="Bali, Indonesia">
+              <option value="Reykjavik, Iceland">
+            </datalist>
+          </p>
+
+          <p>
+            <label for="booking-depart">Departure date</label>
+            <input type="date" id="booking-depart" name="departure" min="2026-07-08" required>
+            <label for="booking-return">Return date</label>
+            <input type="date" id="booking-return" name="return" min="2026-07-09">
+          </p>
+
+          <p>
+            <label for="booking-travelers">Number of travelers</label>
+            <input type="number" id="booking-travelers" name="travelers" min="1" max="10" value="1" required>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Step 2 — Passenger information</legend>
+
+          <p>
+            <label for="title">Title</label>
+            <select id="title" name="title" required>
+              <option value="">Select</option>
+              <option value="mr">Mr.</option>
+              <option value="mrs">Mrs.</option>
+              <option value="ms">Ms.</option>
+              <option value="dr">Dr.</option>
+              <option value="mx">Mx.</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="first-name">First name <abbr title="required">*</abbr></label>
+            <input type="text" id="first-name" name="first-name" autocomplete="given-name" required>
+          </p>
+
+          <p>
+            <label for="last-name">Last name <abbr title="required">*</abbr></label>
+            <input type="text" id="last-name" name="last-name" autocomplete="family-name" required>
+          </p>
+
+          <p>
+            <label for="email">Email address <abbr title="required">*</abbr></label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          </p>
+
+          <p>
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+1 555 000 0000" pattern="[\+]?[0-9\s\-]{7,20}">
+          </p>
+
+          <p>
+            <label for="dob">Date of birth</label>
+            <input type="date" id="dob" name="dob" max="2010-01-01" required>
+          </p>
+
+          <p>
+            <label for="nationality">Nationality</label>
+            <input type="text" id="nationality" name="nationality" list="countries" required>
+            <datalist id="countries">
+              <option value="United States">
+              <option value="United Kingdom">
+              <option value="Canada">
+              <option value="Australia">
+              <option value="Germany">
+              <option value="France">
+              <option value="Japan">
+              <option value="Pakistan">
+              <option value="United Arab Emirates">
+            </datalist>
+          </p>
+
+          <p>
+            <label for="passport">Passport number</label>
+            <input type="text" id="passport" name="passport" pattern="[A-Z0-9]{6,12}" title="6–12 alphanumeric characters">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Step 3 — Preferences</legend>
+
+          <p>
+            <label for="seat-pref">Seat preference</label>
+            <select id="seat-pref" name="seat">
+              <option value="no-pref">No preference</option>
+              <option value="window">Window</option>
+              <option value="aisle">Aisle</option>
+              <option value="middle">Middle</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="meal-pref">Meal preference</label>
+            <select id="meal-pref" name="meal">
+              <option value="standard">Standard</option>
+              <option value="vegetarian">Vegetarian</option>
+              <option value="vegan">Vegan</option>
+              <option value="halal">Halal</option>
+              <option value="kosher">Kosher</option>
+              <option value="gluten-free">Gluten-free</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="special-requests">Special requests</label>
+            <textarea id="special-requests" name="requests" rows="4" cols="50" placeholder="Accessibility needs, celebration occasions, etc."></textarea>
+          </p>
+
+          <p>
+            <label><input type="checkbox" name="travel-insurance" value="yes"> Add travel insurance (+$45)</label>
+          </p>
+
+          <p>
+            <label><input type="checkbox" name="newsletter" value="yes"> Subscribe to travel deals newsletter</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Step 4 — Payment</legend>
+
+          <p>
+            <label for="card-name">Name on card</label>
+            <input type="text" id="card-name" name="card-name" autocomplete="cc-name" required>
+          </p>
+
+          <p>
+            <label for="card-number">Card number</label>
+            <input type="text" id="card-number" name="card-number" inputmode="numeric" autocomplete="cc-number" pattern="[0-9]{13,19}" placeholder="1234 5678 9012 3456" required>
+          </p>
+
+          <p>
+            <label for="card-expiry">Expiry date</label>
+            <input type="month" id="card-expiry" name="card-expiry" min="2026-07" required>
+            <label for="card-cvv">CVV</label>
+            <input type="password" id="card-cvv" name="card-cvv" inputmode="numeric" pattern="[0-9]{3,4}" maxlength="4" required>
+          </p>
+
+          <p>
+            <label for="promo-code">Promo code</label>
+            <input type="text" id="promo-code" name="promo" placeholder="WANDER2026">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Step 5 — Review &amp; confirm</legend>
+
+          <p>
+            <label>
+              <input type="checkbox" name="terms" value="accepted" required>
+              I agree to the <a href="../LICENSE">terms and conditions</a> and cancellation policy
+            </label>
+          </p>
+
+          <p>
+            <label>
+              <input type="checkbox" name="privacy" value="accepted" required>
+              I acknowledge the privacy policy and consent to data processing
+            </label>
+          </p>
+
+          <p>
+            <button type="submit">Confirm booking</button>
+            <button type="reset">Reset form</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Sample Booking Summary</h2>
+
+      <table>
+        <caption>Example reservation breakdown</caption>
+        <thead>
+          <tr>
+            <th scope="col">Item</th>
+            <th scope="col">Details</th>
+            <th scope="col">Date</th>
+            <th scope="col">Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Flight</th>
+            <td>JFK → CDG, Economy</td>
+            <td><time datetime="2026-08-10">Aug 10, 2026</time></td>
+            <td>$489.00</td>
+          </tr>
+          <tr>
+            <th scope="row">Hotel</th>
+            <td>Le Grand Hôtel Paris, 5 nights</td>
+            <td><time datetime="2026-08-10">Aug 10 – 15, 2026</time></td>
+            <td>$1,600.00</td>
+          </tr>
+          <tr>
+            <th scope="row">Car</th>
+            <td>Economy — Toyota Yaris, 5 days</td>
+            <td><time datetime="2026-08-10">Aug 10 – 15, 2026</time></td>
+            <td>$175.00</td>
+          </tr>
+          <tr>
+            <th scope="row">Taxes &amp; fees</th>
+            <td>Airport, city, service</td>
+            <td>—</td>
+            <td>$186.00</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row" colspan="3">Total</th>
+            <td><strong>$2,450.00</strong></td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <aside aria-labelledby="booking-help">
+      <h2 id="booking-help">Booking Assistance</h2>
+
+      <details>
+        <summary>How do I change my booking?</summary>
+        <p>Contact our support team at <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a> with your confirmation number. Change fees may apply.</p>
+      </details>
+
+      <details>
+        <summary>What is your cancellation policy?</summary>
+        <p>Flexible fares can be cancelled up to 24 hours before departure for a full refund. Non-refundable fares may offer partial credit.</p>
+      </details>
+
+      <details>
+        <summary>Is my payment secure?</summary>
+        <p>This demo form submits to a test endpoint. In production, all payments would be processed over encrypted HTTPS connections.</p>
+      </details>
+
+      <p>Need help? Visit our <a href="contact.html">Contact</a> page or call during business hours.</p>
+    </aside>
+
+    <section aria-labelledby="booking-progress">
+      <h2 id="booking-progress">Your booking progress</h2>
+      <p>Form completion estimate:</p>
+      <progress value="0" max="100" id="form-progress">0%</progress>
+      <p><small>Fill in the form above to complete your booking. This progress bar is static without JavaScript.</small></p>
+    </section>
+
+    <section aria-labelledby="booking-notes">
+      <h2 id="booking-notes">Important Notes</h2>
+      <pre><code>Confirmation code format: WP-XXXX-XXXX
+Example: WP-2026-A7B3
+
+Save your confirmation email for check-in.
+Arrive 2 hours early for international flights.</code></pre>
+    </section>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="hotels.html">Hotels</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <address>
+      Email: <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a><br>
+      &copy; <time datetime="2026">2026</time> Muhammad Shahsawar
+    </address>
+  </footer>
+</body>
+</html>

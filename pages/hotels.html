@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find and book hotels worldwide with WanderPath. Resorts, boutique stays, and apartments.">
+  <meta name="author" content="Muhammad Shahsawar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://html-travel-booking.roboticela.com/pages/hotels.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <title>Hotels | WanderPath Travel Booking</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>
+      <a href="../index.html">
+        <img src="../assets/icon.svg" alt="WanderPath logo" width="48" height="48">
+        WanderPath
+      </a>
+    </h1>
+    <p><em>Comfortable stays for every budget</em></p>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="hotels.html" aria-current="page">Hotels</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="hotels-heading">
+      <header>
+        <h2 id="hotels-heading">Search Hotels</h2>
+        <p>From luxury resorts to cozy boutique inns — find your perfect stay.</p>
+      </header>
+
+      <form action="booking.html" method="get">
+        <fieldset>
+          <legend>Hotel search</legend>
+
+          <p>
+            <label for="hotel-location">Location</label>
+            <input type="text" id="hotel-location" name="location" list="hotel-cities" placeholder="City, region, or landmark" required>
+            <datalist id="hotel-cities">
+              <option value="Paris, France">
+              <option value="Rome, Italy">
+              <option value="Bangkok, Thailand">
+              <option value="Cape Town, South Africa">
+              <option value="Vancouver, Canada">
+            </datalist>
+          </p>
+
+          <p>
+            <label for="check-in">Check-in</label>
+            <input type="date" id="check-in" name="checkin" min="2026-07-08" required>
+            <label for="check-out">Check-out</label>
+            <input type="date" id="check-out" name="checkout" min="2026-07-09" required>
+          </p>
+
+          <p>
+            <label for="rooms">Rooms</label>
+            <input type="number" id="rooms" name="rooms" min="1" max="10" value="1">
+            <label for="guests">Guests</label>
+            <input type="number" id="guests" name="guests" min="1" max="20" value="2">
+          </p>
+
+          <p>
+            <label for="hotel-type">Property type</label>
+            <select id="hotel-type" name="type">
+              <option value="all">All types</option>
+              <option value="hotel">Hotel</option>
+              <option value="resort">Resort</option>
+              <option value="apartment">Apartment</option>
+              <option value="hostel">Hostel</option>
+              <option value="villa">Villa</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="star-rating">Minimum star rating</label>
+            <input type="range" id="star-rating" name="stars" min="1" max="5" value="3">
+            <output for="star-rating">3 stars</output>
+          </p>
+
+          <p>
+            <label><input type="checkbox" name="breakfast" value="yes"> Free breakfast</label>
+            <label><input type="checkbox" name="pool" value="yes"> Swimming pool</label>
+            <label><input type="checkbox" name="wifi" value="yes" checked> Free Wi-Fi</label>
+            <label><input type="checkbox" name="parking" value="yes"> Free parking</label>
+          </p>
+
+          <p>
+            <button type="submit">Search hotels</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="featured-hotels">
+      <h2 id="featured-hotels">Featured Properties</h2>
+
+      <article>
+        <header>
+          <h3>Le Grand Hôtel Paris</h3>
+          <p>Paris, France — <meter value="5" min="0" max="5">5 stars</meter></p>
+        </header>
+        <figure>
+          <img src="../assets/preview.svg" alt="Le Grand Hôtel Paris exterior view" width="600" height="315">
+          <figcaption>Elegant accommodations near the Champs-Élysées</figcaption>
+        </figure>
+        <p>Historic luxury hotel with Michelin-star dining and a rooftop terrace overlooking the city skyline.</p>
+        <ul>
+          <li>Free cancellation until 48 hours before check-in</li>
+          <li>Spa and fitness center</li>
+          <li>Concierge service</li>
+        </ul>
+        <p>From <data value="320">$320</data> per night</p>
+        <p><a href="booking.html?hotel=le-grand-paris">Book now</a></p>
+      </article>
+
+      <article>
+        <header>
+          <h3>Azure Bay Resort</h3>
+          <p>Bali, Indonesia — <meter value="4.5" min="0" max="5">4.5 stars</meter></p>
+        </header>
+        <figure>
+          <img src="../assets/preview.svg" alt="Azure Bay Resort beachfront villas" width="600" height="315">
+          <figcaption>Beachfront villas with private infinity pools</figcaption>
+        </figure>
+        <p>Tropical paradise with overwater bungalows, yoga pavilion, and world-class snorkeling.</p>
+        <p>From <data value="275">$275</data> per night</p>
+        <p><a href="booking.html?hotel=azure-bay">Book now</a></p>
+      </article>
+
+      <article>
+        <header>
+          <h3>Harbor View Suites</h3>
+          <p>Vancouver, Canada — <meter value="4" min="0" max="5">4 stars</meter></p>
+        </header>
+        <p>Modern suites with panoramic harbor views. Walking distance to Stanley Park and Granville Island.</p>
+        <p>From <data value="189">$189</data> per night</p>
+        <p><a href="booking.html?hotel=harbor-view">Book now</a></p>
+      </article>
+    </section>
+
+    <section aria-labelledby="comparison-heading">
+      <h2 id="comparison-heading">Hotel Comparison</h2>
+
+      <table>
+        <caption>Side-by-side amenity comparison</caption>
+        <thead>
+          <tr>
+            <th scope="col">Hotel</th>
+            <th scope="col">Location</th>
+            <th scope="col">Rating</th>
+            <th scope="col">Pool</th>
+            <th scope="col">Breakfast</th>
+            <th scope="col">Price/night</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Le Grand Hôtel</th>
+            <td>Paris</td>
+            <td>5★</td>
+            <td>Yes</td>
+            <td>Included</td>
+            <td>$320</td>
+          </tr>
+          <tr>
+            <th scope="row">Azure Bay Resort</th>
+            <td>Bali</td>
+            <td>4.5★</td>
+            <td>Yes</td>
+            <td>Included</td>
+            <td>$275</td>
+          </tr>
+          <tr>
+            <th scope="row">Harbor View Suites</th>
+            <td>Vancouver</td>
+            <td>4★</td>
+            <td>No</td>
+            <td>Optional</td>
+            <td>$189</td>
+          </tr>
+          <tr>
+            <th scope="row">Desert Oasis Inn</th>
+            <td>Marrakech</td>
+            <td>4★</td>
+            <td>Yes</td>
+            <td>Included</td>
+            <td>$145</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <aside aria-labelledby="hotel-faq">
+      <h2 id="hotel-faq">Hotel FAQ</h2>
+
+      <details>
+        <summary>What is the check-in time?</summary>
+        <p>Standard check-in is <time datetime="15:00">3:00 PM</time> and check-out is <time datetime="11:00">11:00 AM</time>. Early check-in may be available upon request.</p>
+      </details>
+
+      <details>
+        <summary>Are pets allowed?</summary>
+        <p>Pet policies vary by property. Use the filters on the search form or contact us for pet-friendly options.</p>
+      </details>
+
+      <blockquote>
+        <p>A hotel room is more than a place to sleep — it is the first chapter of your adventure.</p>
+      </blockquote>
+    </aside>
+
+    <section aria-labelledby="hotel-cta">
+      <h2 id="hotel-cta">Reserve Your Stay</h2>
+      <p><a href="booking.html">Complete your hotel booking →</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="hotels.html">Hotels</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <address>
+      Email: <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a><br>
+      &copy; <time datetime="2026">2026</time> Muhammad Shahsawar
+    </address>
+  </footer>
+</body>
+</html>

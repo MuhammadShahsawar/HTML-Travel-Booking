@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact WanderPath for travel booking support, partnerships, and inquiries.">
+  <meta name="author" content="Muhammad Shahsawar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://html-travel-booking.roboticela.com/pages/contact.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <title>Contact | WanderPath Travel Booking</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>
+      <a href="../index.html">
+        <img src="../assets/icon.svg" alt="WanderPath logo" width="48" height="48">
+        WanderPath
+      </a>
+    </h1>
+    <p><em>We are here to help you travel</em></p>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="hotels.html">Hotels</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="contact-heading">
+      <header>
+        <h2 id="contact-heading">Get in Touch</h2>
+        <p>Have questions about your trip? Our team is ready to assist you.</p>
+      </header>
+
+      <address>
+        <strong>WanderPath Travel</strong><br>
+        Roboticela Studios<br>
+        Email: <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a><br>
+        Website: <a href="https://html-travel-booking.roboticela.com">html-travel-booking.roboticela.com</a><br>
+        GitHub: <a href="https://github.com/MuhammadShahsawar">github.com/MuhammadShahsawar</a>
+      </address>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="contact-form-heading">
+      <h2 id="contact-form-heading">Send Us a Message</h2>
+
+      <form action="https://httpbin.org/post" method="post">
+        <fieldset>
+          <legend>Contact form</legend>
+
+          <p>
+            <label for="contact-name">Full name <abbr title="required">*</abbr></label>
+            <input type="text" id="contact-name" name="name" autocomplete="name" required>
+          </p>
+
+          <p>
+            <label for="contact-email">Email <abbr title="required">*</abbr></label>
+            <input type="email" id="contact-email" name="email" autocomplete="email" required>
+          </p>
+
+          <p>
+            <label for="contact-subject">Subject</label>
+            <select id="contact-subject" name="subject" required>
+              <option value="">Select a topic</option>
+              <option value="booking">Booking inquiry</option>
+              <option value="change">Change or cancel reservation</option>
+              <option value="feedback">Feedback</option>
+              <option value="partnership">Partnership opportunity</option>
+              <option value="technical">Technical support</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="contact-booking-ref">Booking reference (if applicable)</label>
+            <input type="text" id="contact-booking-ref" name="booking-ref" placeholder="WP-XXXX-XXXX" pattern="WP-[A-Z0-9]{4}-[A-Z0-9]{4}">
+          </p>
+
+          <p>
+            <label for="contact-priority">Priority</label>
+            <input type="range" id="contact-priority" name="priority" min="1" max="5" value="3">
+            <output for="contact-priority">Normal</output>
+          </p>
+
+          <p>
+            <label for="contact-message">Message <abbr title="required">*</abbr></label>
+            <textarea id="contact-message" name="message" rows="6" cols="50" required placeholder="How can we help you?"></textarea>
+          </p>
+
+          <p>
+            <label for="contact-attachment">Attachment (booking confirmation, etc.)</label>
+            <input type="file" id="contact-attachment" name="attachment" accept=".pdf,.png,.jpg,.jpeg">
+          </p>
+
+          <p>
+            <label>
+              <input type="checkbox" name="copy" value="yes" checked>
+              Send me a copy of this message
+            </label>
+          </p>
+
+          <p>
+            <button type="submit">Send message</button>
+            <button type="reset">Clear</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="hours-heading">
+      <h2 id="hours-heading">Support Hours</h2>
+
+      <table>
+        <caption>Customer support availability</caption>
+        <thead>
+          <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Hours (<abbr title="Coordinated Universal Time">UTC</abbr>)</th>
+            <th scope="col">Channels</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Monday – Friday</th>
+            <td><time datetime="08:00">08:00</time> – <time datetime="20:00">20:00</time></td>
+            <td>Email, form</td>
+          </tr>
+          <tr>
+            <th scope="row">Saturday</th>
+            <td><time datetime="10:00">10:00</time> – <time datetime="16:00">16:00</time></td>
+            <td>Email</td>
+          </tr>
+          <tr>
+            <th scope="row">Sunday</th>
+            <td>Closed</td>
+            <td>Emergency email only</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>Average response time: <meter value="0.85" min="0" max="1" low="0.3" high="0.7" optimum="1">Under 4 hours</meter></p>
+    </section>
+
+    <aside aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+      <details>
+        <summary>How do I retrieve my booking confirmation?</summary>
+        <p>Check your email inbox for a message from <samp>bookings@roboticela.com</samp>. Include your reference number in any support request.</p>
+      </details>
+
+      <details>
+        <summary>Can I book for a group?</summary>
+        <p>Yes! For groups of 10 or more travelers, contact us directly with your itinerary requirements and we will provide a custom quote.</p>
+      </details>
+
+      <details>
+        <summary>Do you offer corporate travel accounts?</summary>
+        <p>We support business travel programs. Email <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a> with your company details.</p>
+      </details>
+
+      <details open>
+        <summary>Is this site accessible?</summary>
+        <p>Yes. WanderPath is built with semantic HTML5, skip links, ARIA labels, and keyboard-navigable forms — no JavaScript required.</p>
+      </details>
+    </aside>
+
+    <section aria-labelledby="map-heading">
+      <h2 id="map-heading">Find Us</h2>
+      <p>Explore our project repository and documentation online.</p>
+
+      <figure>
+        <img src="../assets/icon.svg" alt="WanderPath location marker icon" width="128" height="128">
+        <figcaption>WanderPath — Available worldwide, hosted on GitHub Pages</figcaption>
+      </figure>
+
+      <p>
+        Repository: <a href="https://github.com/MuhammadShahsawar/HTML-Travel-Booking">github.com/MuhammadShahsawar/HTML-Travel-Booking</a>
+      </p>
+    </section>
+
+    <section aria-labelledby="social-heading">
+      <h2 id="social-heading">Connect</h2>
+      <ul>
+        <li>GitHub: <a href="https://github.com/MuhammadShahsawar" rel="me">@MuhammadShahsawar</a></li>
+        <li>Email: <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a></li>
+        <li>Live site: <a href="https://html-travel-booking.roboticela.com">html-travel-booking.roboticela.com</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="feedback-heading">
+      <h2 id="feedback-heading">Quick Feedback</h2>
+      <form action="https://httpbin.org/post" method="post">
+        <fieldset>
+          <legend>Rate your experience</legend>
+          <p>How satisfied are you with WanderPath?</p>
+          <p>
+            <label><input type="radio" name="satisfaction" value="1"> Very dissatisfied</label>
+            <label><input type="radio" name="satisfaction" value="2"> Dissatisfied</label>
+            <label><input type="radio" name="satisfaction" value="3"> Neutral</label>
+            <label><input type="radio" name="satisfaction" value="4"> Satisfied</label>
+            <label><input type="radio" name="satisfaction" value="5" checked> Very satisfied</label>
+          </p>
+          <p>
+            <button type="submit">Submit feedback</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+    <blockquote cite="https://html-travel-booking.roboticela.com">
+      <p><q>Great travel experiences start with great communication.</q></p>
+      <footer>— WanderPath Team</footer>
+    </blockquote>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="hotels.html">Hotels</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <address>
+      Email: <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a><br>
+      &copy; <time datetime="2026">2026</time> Muhammad Shahsawar
+    </address>
+    <p>
+      <small>
+        <a href="../sitemap.xml">Sitemap</a> |
+        <a href="../robots.txt">Robots.txt</a>
+      </small>
+    </p>
+  </footer>
+</body>
+</html>

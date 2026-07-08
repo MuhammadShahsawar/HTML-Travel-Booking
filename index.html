@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WanderPath — Book flights, hotels, cars, and discover destinations. A pure HTML5 travel booking experience.">
+  <meta name="author" content="Muhammad Shahsawar">
+  <meta name="keywords" content="travel, booking, flights, hotels, cars, destinations, HTML5">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://html-travel-booking.roboticela.com/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>WanderPath — Home | Travel Booking</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>
+      <a href="index.html">
+        <img src="assets/icon.svg" alt="WanderPath logo" width="48" height="48">
+        WanderPath
+      </a>
+    </h1>
+    <p><em>Your journey begins with a single click — <strong>pure HTML5</strong>, no frameworks.</em></p>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="pages/flights.html">Flights</a></li>
+        <li><a href="pages/hotels.html">Hotels</a></li>
+        <li><a href="pages/cars.html">Cars</a></li>
+        <li><a href="pages/destinations.html">Destinations</a></li>
+        <li><a href="pages/booking.html">Booking</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="hero-heading">
+      <header>
+        <h2 id="hero-heading">Explore the World with <abbr title="WanderPath Travel Booking">WP</abbr></h2>
+        <p>Plan unforgettable trips with flights, hotels, rental cars, and curated destinations — built entirely with semantic <code>HTML5</code>.</p>
+      </header>
+
+      <figure>
+        <img src="assets/preview.svg" alt="WanderPath travel booking banner showing flights, hotels, and destinations" width="1200" height="630">
+        <figcaption>Discover seamless travel planning — <time datetime="2026">2026</time> edition</figcaption>
+      </figure>
+
+      <article>
+        <h3>Quick Search</h3>
+        <form action="pages/booking.html" method="get">
+          <fieldset>
+            <legend>Find your next adventure</legend>
+
+            <p>
+              <label for="trip-type">Trip type</label>
+              <select id="trip-type" name="trip-type" required>
+                <option value="">Select trip type</option>
+                <option value="round-trip">Round trip</option>
+                <option value="one-way">One way</option>
+                <option value="multi-city">Multi-city</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="destination">Destination</label>
+              <input type="text" id="destination" name="destination" list="destinations-list" placeholder="City or airport" required>
+              <datalist id="destinations-list">
+                <option value="Paris, France">
+                <option value="Tokyo, Japan">
+                <option value="New York, USA">
+                <option value="Dubai, UAE">
+                <option value="Sydney, Australia">
+                <option value="Istanbul, Turkey">
+              </datalist>
+            </p>
+
+            <p>
+              <label for="depart">Departure date</label>
+              <input type="date" id="depart" name="depart" min="2026-07-08" required>
+            </p>
+
+            <p>
+              <label for="return-date">Return date</label>
+              <input type="date" id="return-date" name="return" min="2026-07-09">
+            </p>
+
+            <p>
+              <label for="travelers">Travelers</label>
+              <input type="number" id="travelers" name="travelers" min="1" max="9" value="1" required>
+            </p>
+
+            <p>
+              <button type="submit">Search trips</button>
+              <button type="reset">Clear form</button>
+            </p>
+          </fieldset>
+        </form>
+      </article>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="services-heading">
+      <h2 id="services-heading">Our Services</h2>
+
+      <article>
+        <header>
+          <h3><a href="pages/flights.html">Flights</a></h3>
+        </header>
+        <p>Compare routes, cabin classes, and airlines worldwide. From economy to first class — find the perfect fare.</p>
+        <ul>
+          <li>Domestic and international routes</li>
+          <li>Flexible date search</li>
+          <li>Baggage options included</li>
+        </ul>
+        <footer><p><a href="pages/flights.html">Browse flights →</a></p></footer>
+      </article>
+
+      <article>
+        <header>
+          <h3><a href="pages/hotels.html">Hotels</a></h3>
+        </header>
+        <p>Stay at boutique hotels, resorts, and apartments in every corner of the globe.</p>
+        <ul>
+          <li>Free cancellation on select stays</li>
+          <li>Verified guest reviews</li>
+          <li>Best price guarantee</li>
+        </ul>
+        <footer><p><a href="pages/hotels.html">Find hotels →</a></p></footer>
+      </article>
+
+      <article>
+        <header>
+          <h3><a href="pages/cars.html">Car Rentals</a></h3>
+        </header>
+        <p>Pick up a vehicle at the airport or downtown. SUVs, sedans, electric cars, and more.</p>
+        <footer><p><a href="pages/cars.html">Rent a car →</a></p></footer>
+      </article>
+
+      <article>
+        <header>
+          <h3><a href="pages/destinations.html">Destinations</a></h3>
+        </header>
+        <p>Get inspired by curated guides to beaches, mountains, cities, and hidden gems.</p>
+        <footer><p><a href="pages/destinations.html">Explore destinations →</a></p></footer>
+      </article>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="deals-heading">
+      <h2 id="deals-heading">Featured Deals</h2>
+
+      <table>
+        <caption>Top travel deals for <time datetime="2026-07">July 2026</time></caption>
+        <thead>
+          <tr>
+            <th scope="col">Destination</th>
+            <th scope="col">Package</th>
+            <th scope="col">Duration</th>
+            <th scope="col">Price from</th>
+            <th scope="col">Availability</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Barcelona, Spain</td>
+            <td>Flight + Hotel</td>
+            <td>5 nights</td>
+            <td><data value="649">$649</data></td>
+            <td><meter value="0.7" min="0" max="1" low="0.3" high="0.7" optimum="0.9">70% available</meter></td>
+          </tr>
+          <tr>
+            <td>Bali, Indonesia</td>
+            <td>Resort Stay</td>
+            <td>7 nights</td>
+            <td><data value="899">$899</data></td>
+            <td><meter value="0.4" min="0" max="1" low="0.3" high="0.7" optimum="0.9">40% available</meter></td>
+          </tr>
+          <tr>
+            <td>Reykjavik, Iceland</td>
+            <td>Adventure Tour</td>
+            <td>4 nights</td>
+            <td><data value="1120">$1,120</data></td>
+            <td><meter value="0.85" min="0" max="1" low="0.3" high="0.7" optimum="0.9">85% available</meter></td>
+          </tr>
+          <tr>
+            <td>Marrakech, Morocco</td>
+            <td>City Break</td>
+            <td>3 nights</td>
+            <td><data value="520">$520</data></td>
+            <td><meter value="0.55" min="0" max="1" low="0.3" high="0.7" optimum="0.9">55% available</meter></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5"><small>Prices shown per person. Taxes and fees may apply.</small></td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <aside aria-labelledby="tips-heading">
+      <h2 id="tips-heading">Travel Tips</h2>
+
+      <details>
+        <summary>How early should I book flights?</summary>
+        <p>For international travel, booking <mark>6–8 weeks</mark> in advance typically offers the best balance of price and availability.</p>
+      </details>
+
+      <details>
+        <summary>What documents do I need?</summary>
+        <p>Ensure your passport is valid for at least six months beyond your return date. Check visa requirements for your destination.</p>
+      </details>
+
+      <details open>
+        <summary>Can I modify my booking?</summary>
+        <p>Most bookings can be changed through our <a href="pages/booking.html">Booking</a> page. Change fees may apply depending on the fare type.</p>
+      </details>
+
+      <blockquote cite="https://www.lonelyplanet.com/">
+        <p>Travel is the only thing you buy that makes you richer.</p>
+        <footer>— <cite>Lonely Planet</cite></footer>
+      </blockquote>
+    </aside>
+
+    <section aria-labelledby="testimonials-heading">
+      <h2 id="testimonials-heading">What Travelers Say</h2>
+
+      <article>
+        <header>
+          <h3>Sarah M.</h3>
+          <p>Reviewed on <time datetime="2026-06-15">June 15, 2026</time></p>
+        </header>
+        <p>Booked a round-trip to Tokyo in minutes. The HTML forms were straightforward and accessible on every device.</p>
+        <p>Rating: <meter value="5" min="0" max="5">5 out of 5</meter></p>
+      </article>
+
+      <article>
+        <header>
+          <h3>James K.</h3>
+          <p>Reviewed on <time datetime="2026-05-28">May 28, 2026</time></p>
+        </header>
+        <p>Found an amazing hotel deal in Barcelona. Loved the clear table layout for comparing prices.</p>
+        <p>Rating: <meter value="4.5" min="0" max="5">4.5 out of 5</meter></p>
+      </article>
+    </section>
+
+    <section aria-labelledby="progress-heading">
+      <h2 id="progress-heading">Summer Travel Season</h2>
+      <p>Booking progress for peak season:</p>
+      <progress value="72" max="100">72%</progress>
+      <p><small>72% of summer inventory reserved — book early to secure your dates.</small></p>
+    </section>
+
+    <section aria-labelledby="media-heading">
+      <h2 id="media-heading">Travel Inspiration</h2>
+      <p>Listen to our travel podcast preview or watch a destination highlight reel.</p>
+
+      <article>
+        <h3>Podcast: WanderPath Weekly</h3>
+        <audio controls preload="metadata">
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+          Your browser does not support the audio element. Visit our <a href="pages/contact.html">Contact</a> page for alternatives.
+        </audio>
+      </article>
+
+      <article>
+        <h3>Video: Top 10 Destinations</h3>
+        <video controls width="640" height="360" poster="assets/preview.svg">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+      </article>
+    </section>
+
+    <section aria-labelledby="glossary-heading">
+      <h2 id="glossary-heading">Travel Glossary</h2>
+      <dl>
+        <dt><dfn>PNR</dfn></dt>
+        <dd>Passenger Name Record — your unique booking reference number.</dd>
+        <dt><dfn>Layover</dfn></dt>
+        <dd>A stop between connecting flights, typically lasting less than 24 hours.</dd>
+        <dt><dfn>Fare Class</dfn></dt>
+        <dd>The ticket category that determines price, flexibility, and baggage allowance.</dd>
+        <dt><dfn>Red-eye</dfn></dt>
+        <dd>An overnight flight that departs late and arrives early the next morning.</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <h2 id="cta-heading">Ready to Travel?</h2>
+      <p>Start your booking today or reach out to our team for personalized assistance.</p>
+      <p>
+        <a href="pages/booking.html">Start Booking</a>
+        |
+        <a href="pages/contact.html">Contact Us</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <section aria-labelledby="footer-about">
+      <h2 id="footer-about">About WanderPath</h2>
+      <p>WanderPath is an open-source, portfolio-grade travel booking website built with <var>HTML5</var> only — demonstrating semantic markup, accessibility, and modern web standards without CSS or JavaScript.</p>
+    </section>
+
+    <section aria-labelledby="footer-links">
+      <h2 id="footer-links">Quick Links</h2>
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pages/flights.html">Flights</a></li>
+          <li><a href="pages/hotels.html">Hotels</a></li>
+          <li><a href="pages/cars.html">Cars</a></li>
+          <li><a href="pages/destinations.html">Destinations</a></li>
+          <li><a href="pages/booking.html">Booking</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section aria-labelledby="footer-contact">
+      <h2 id="footer-contact">Contact</h2>
+      <address>
+        WanderPath Travel<br>
+        Email: <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a><br>
+        Web: <a href="https://html-travel-booking.roboticela.com">html-travel-booking.roboticela.com</a><br>
+        GitHub: <a href="https://github.com/MuhammadShahsawar">@MuhammadShahsawar</a>
+      </address>
+    </section>
+
+    <p>
+      <small>
+        &copy; <time datetime="2026">2026</time> Muhammad Shahsawar. Licensed under the
+        <a href="LICENSE">MIT License</a>.
+        Last updated: <time datetime="2026-07-08">July 8, 2026</time>.
+      </small>
+    </p>
+
+    <p>
+      <small>
+        Keyboard shortcut reference: press <kbd>Ctrl</kbd> + <kbd>F</kbd> to search this page.
+        Site map: <a href="sitemap.xml">sitemap.xml</a> |
+        <a href="robots.txt">robots.txt</a>
+      </small>
+    </p>
+  </footer>
+</body>
+</html>

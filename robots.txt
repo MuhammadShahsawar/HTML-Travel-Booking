@@ -1,0 +1,8 @@
+# WanderPath Travel Booking — robots.txt
+# https://html-travel-booking.roboticela.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://html-travel-booking.roboticela.com/sitemap.xml

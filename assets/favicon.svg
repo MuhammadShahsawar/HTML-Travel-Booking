@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="WanderPath">
+  <rect width="32" height="32" rx="7" fill="#0369a1"/>
+  <circle cx="24" cy="8" r="4" fill="#fef08a"/>
+  <g transform="translate(16 17)">
+    <path d="M-9 2h18l-3-2h-12z" fill="#f8fafc"/>
+    <path d="M-2-6h4v8h-4z" fill="#e2e8f0"/>
+    <path d="M-9 2-4 6h-3z" fill="#cbd5e1"/>
+    <path d="M9 2 4 6h3z" fill="#cbd5e1"/>
+  </g>
+</svg>

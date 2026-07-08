@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search and compare flights worldwide with WanderPath. Round-trip, one-way, and multi-city options.">
+  <meta name="author" content="Muhammad Shahsawar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://html-travel-booking.roboticela.com/pages/flights.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <title>Flights | WanderPath Travel Booking</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>
+      <a href="../index.html">
+        <img src="../assets/icon.svg" alt="WanderPath logo" width="48" height="48">
+        WanderPath
+      </a>
+    </h1>
+    <p><em>Flights to every corner of the globe</em></p>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html" aria-current="page">Flights</a></li>
+        <li><a href="hotels.html">Hotels</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="flights-heading">
+      <header>
+        <h2 id="flights-heading">Search Flights</h2>
+        <p>Find the best fares for domestic and international travel. All prices in <abbr title="United States Dollar">USD</abbr>.</p>
+      </header>
+
+      <form action="booking.html" method="get">
+        <fieldset>
+          <legend>Flight search criteria</legend>
+
+          <p>
+            <label><input type="radio" name="trip" value="round-trip" checked> Round trip</label>
+            <label><input type="radio" name="trip" value="one-way"> One way</label>
+            <label><input type="radio" name="trip" value="multi-city"> Multi-city</label>
+          </p>
+
+          <p>
+            <label for="from">From</label>
+            <input type="text" id="from" name="from" list="airports" placeholder="Departure city" required>
+          </p>
+
+          <p>
+            <label for="to">To</label>
+            <input type="text" id="to" name="to" list="airports" placeholder="Arrival city" required>
+          </p>
+
+          <datalist id="airports">
+            <option value="JFK — New York">
+            <option value="LHR — London Heathrow">
+            <option value="CDG — Paris Charles de Gaulle">
+            <option value="DXB — Dubai International">
+            <option value="NRT — Tokyo Narita">
+            <option value="SYD — Sydney">
+            <option value="IST — Istanbul">
+            <option value="SIN — Singapore Changi">
+          </datalist>
+
+          <p>
+            <label for="departure">Departure</label>
+            <input type="date" id="departure" name="departure" min="2026-07-08" required>
+          </p>
+
+          <p>
+            <label for="flight-return">Return</label>
+            <input type="date" id="flight-return" name="return" min="2026-07-09">
+          </p>
+
+          <p>
+            <label for="cabin">Cabin class</label>
+            <select id="cabin" name="cabin">
+              <option value="economy">Economy</option>
+              <option value="premium-economy">Premium Economy</option>
+              <option value="business">Business</option>
+              <option value="first">First Class</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="adults">Adults</label>
+            <input type="number" id="adults" name="adults" min="1" max="9" value="1">
+            <label for="children">Children</label>
+            <input type="number" id="children" name="children" min="0" max="8" value="0">
+            <label for="infants">Infants</label>
+            <input type="number" id="infants" name="infants" min="0" max="4" value="0">
+          </p>
+
+          <p>
+            <label><input type="checkbox" name="direct" value="yes"> Direct flights only</label>
+          </p>
+
+          <p>
+            <button type="submit">Search flights</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="results-heading">
+      <h2 id="results-heading">Popular Routes</h2>
+
+      <table>
+        <caption>Sample flight results — <time datetime="2026-07-08">July 8, 2026</time></caption>
+        <thead>
+          <tr>
+            <th scope="col">Airline</th>
+            <th scope="col">Route</th>
+            <th scope="col">Departure</th>
+            <th scope="col">Duration</th>
+            <th scope="col">Stops</th>
+            <th scope="col">Price</th>
+            <th scope="col">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>SkyWings</td>
+            <td>JFK → LHR</td>
+            <td><time datetime="2026-08-10T08:30">Aug 10, 08:30</time></td>
+            <td>7h 15m</td>
+            <td>Nonstop</td>
+            <td><data value="489">$489</data></td>
+            <td><a href="booking.html?flight=skywings-jfk-lhr">Select</a></td>
+          </tr>
+          <tr>
+            <td>Pacific Air</td>
+            <td>LAX → NRT</td>
+            <td><time datetime="2026-08-12T22:00">Aug 12, 22:00</time></td>
+            <td>11h 40m</td>
+            <td>Nonstop</td>
+            <td><data value="720">$720</data></td>
+            <td><a href="booking.html?flight=pacific-lax-nrt">Select</a></td>
+          </tr>
+          <tr>
+            <td>EuroConnect</td>
+            <td>CDG → DXB</td>
+            <td><time datetime="2026-08-15T14:15">Aug 15, 14:15</time></td>
+            <td>6h 50m</td>
+            <td>1 stop</td>
+            <td><data value="395">$395</data></td>
+            <td><a href="booking.html?flight=euroconnect-cdg-dxb">Select</a></td>
+          </tr>
+          <tr>
+            <td>Global Airways</td>
+            <td>SYD → SIN</td>
+            <td><time datetime="2026-08-18T06:45">Aug 18, 06:45</time></td>
+            <td>8h 10m</td>
+            <td>Nonstop</td>
+            <td><data value="410">$410</data></td>
+            <td><a href="booking.html?flight=global-syd-sin">Select</a></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="7"><small>Fares subject to change. Baggage fees may apply.</small></td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <aside aria-labelledby="flight-tips">
+      <h2 id="flight-tips">Flight Tips</h2>
+
+      <details>
+        <summary>What is a red-eye flight?</summary>
+        <p>A <dfn>red-eye</dfn> flight departs late at night and lands early the next morning, letting you maximize daytime at your destination.</p>
+      </details>
+
+      <details>
+        <summary>How do layovers work?</summary>
+        <p>A layover is a scheduled stop between connecting flights. Allow at least 90 minutes for international connections.</p>
+      </details>
+
+      <ol>
+        <li>Arrive at the airport 2–3 hours before international departures</li>
+        <li>Keep liquids under 100ml in carry-on bags</li>
+        <li>Download boarding passes before arriving at the gate</li>
+      </ol>
+    </aside>
+
+    <section aria-labelledby="airlines-heading">
+      <h2 id="airlines-heading">Partner Airlines</h2>
+      <ul>
+        <li>SkyWings — <q>Fly beyond horizons</q></li>
+        <li>Pacific Air — <q>Connecting continents</q></li>
+        <li>EuroConnect — <q>Europe made easy</q></li>
+        <li>Global Airways — <q>Your world, our routes</q></li>
+        <li>Aurora Jet — <q>Northern lights, southern comfort</q></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="ruby-heading">
+      <h2 id="ruby-heading">International Airport Names</h2>
+      <p>Some airport names include non-Latin scripts with transliteration:</p>
+      <p>
+        <ruby>東京<rt>とうきょう</rt></ruby> (Tokyo) —
+        <ruby>دبي<rt>Dubayy</rt></ruby> (Dubai)
+      </p>
+    </section>
+
+    <section aria-labelledby="flight-cta">
+      <h2 id="flight-cta">Book Your Flight</h2>
+      <p>Ready to fly? Proceed to our booking page to complete your reservation.</p>
+      <p><a href="booking.html">Go to Booking →</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="hotels.html">Hotels</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <address>
+      Email: <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a><br>
+      &copy; <time datetime="2026">2026</time> Muhammad Shahsawar
+    </address>
+  </footer>
+</body>
+</html>
